@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Hans Aggarwal
+Roll Number: 2601420026
+Date: Sat Dec 12 05:52:25 UTC 2026
+------------------------------------------
+CPU INFORMATION
+CPU Model: AMD Ryzen 7 7735HS with Radeon Graphics
+Number of Cores: 8
+------------------------------------------
+MEMORY INFORMATION
+Total Memory: 7.4Gi
+Used Memory: 615Mi
+------------------------------------------
+TOP 3 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+     85 systemd-udevd    0.0
+   1182 wsl-pro-service  0.0
+      1 systemd          0.0
+==========================================
+Report generated successfully.
+==========================================
